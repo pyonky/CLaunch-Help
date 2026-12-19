@@ -1,0 +1,64 @@
+﻿<html>
+<head>
+<title>自动解钩设置对话框</title>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<link rel="stylesheet" type="text/css" href="help.css">
+</head>
+
+<body>
+
+<div class="h1"><img src="images/Title.png">自动解钩设置对话框</div>
+
+<div class="p1">
+单击<a href="dlgItemProp.htm#autounhook"><b>自动解钩设置</b></a>按钮时显示此对话框；该按钮位于程序或文档项目的“<b>项目属性</b>”对话框中。
+</div>
+
+<br><hr><br>
+
+<div class="p1">
+以下设置仅对打开此对话框时所针对的项目生效。
+</div>
+
+<div class="h2"><img src="images/Dot.png">在启动此程序之前解除挂钩</div>
+<div class="p2">
+在该项目中注册的程序启动前，自动执行<a href="extSuspend.htm">解钩</a>。<br>
+如果该程序是作为<a href="extChainLaunch.htm">链式启动项目</a>启动的，则忽略此选项。
+</div>
+
+<div class="h2"><img src="images/Dot.png">已启动的程序退出后自动恢复挂钩<sup>*1</sup></div>
+<div class="p2">
+监视已启动的程序，并在其退出后自动恢复挂钩。<br>
+如果程序是以管理员权限启动的，则忽略此选项。
+</div>
+
+<div class="h2"><img src="images/Dot.png">指定的程序退出后自动恢复挂钩<sup>*1</sup></div>
+<div class="p2">
+监视用户指定的程序，并在其退出后自动恢复挂钩。
+</div>
+
+<br>
+<div class="p1">
+<div class="note_num">
+<b>*1 如果同时启用两个恢复挂钩选项，则其中任一程序退出后都会恢复挂钩。</b>
+</div>
+</div>
+
+<br><hr><br>
+
+<div class="p1">
+以下为影响所有已注册项目的通用设置。
+</div>
+
+<div class="h2"><img src="images/Dot.png">解钩与启动程序之间的延迟</div>
+<div class="p2">
+解钩后，等待指定的延迟时间，再启动已注册的程序。
+</div>
+
+<div class="h2"><img src="images/Dot.png">CLaunch 出现时恢复挂钩</div>
+<div class="p2">
+手动恢复挂钩时，无需再次选择“<b>解除挂钩</b>”（该命令位于<a href="menuMain.htm"><b>主菜单</b></a>中）；只要 CLaunch 窗口出现，挂钩就会自动恢复。<br>
+解钩期间，可以通过单击任务栏托盘图标或<a href="extStartupOption.htm"><b>启动多个 CLaunch 实例</b></a>来显示 CLaunch 窗口。
+</div>
+
+</body>
+</html>

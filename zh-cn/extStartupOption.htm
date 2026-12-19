@@ -1,0 +1,57 @@
+﻿<html>
+<head>
+<title>启动选项</title>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<link rel="stylesheet" type="text/css" href="help.css">
+</head>
+
+<body>
+
+<div class="h1"><img src="images/Title.png">启动选项</div>
+<div class="h2"><img src="images/Dot.png">命令行参数</div>
+<div class="p2">
+启动 CLaunch 时可以指定以下命令行参数。<br><br>
+
+<table class="opttbl">
+<tr class="wide"><td class="optsw1">/n</td><td class="sep">:</td><td>以非常驻模式启动 CLaunch。<br>
+CLaunch 在启动时显示，隐藏后即退出。<br>
+默认情况下，它会显示在 CLaunch 上次关闭时的位置；也可以与 /m 或 /s 组合使用来指定显示位置。</td></tr>
+
+<tr class="wide"><td class="optsw1">/nh</td><td class="sep">:</td><td>以<a href="extSuspend.htm">解钩</a>状态启动 CLaunch。</td></tr>
+
+<tr class="wide"><td class="optsw1">/l</td><td class="sep">:</td><td>以固定状态显示 CLaunch。<br>
+默认情况下，它会显示在 CLaunch 上次关闭时的位置；也可以与 /m 或 /s 组合使用来指定显示位置。</td></tr>
+
+<tr class="wide"><td class="optsw1">/m</td><td class="sep">:</td><td>在当前光标位置显示 CLaunch。</td></tr>
+
+<tr class="wide"><td class="optsw1">/s</td><td class="sep">:</td><td>在指定坐标处显示 CLaunch。<br>
+<span class="fmtlabel">格式</span> : <span class="fmt">/s[</span>X 坐标<span class="fmt">]:[</span>Y 坐标<span class="fmt">]</span><br>
+<span class="fmtlabel">示例</span> : <span class="fmt">/s200:100</span></td></tr>
+
+<tr class="wide"><td class="optsw1">/p</td><td class="sep">:</td><td>指定初始显示的页面。<br>
+<span class="fmtlabel">格式</span> : <span class="fmt">/p[</span>页码<span class="fmt">]</span><br>
+<span class="fmtlabel">示例</span> : <span class="fmt">/p2</span></td></tr>
+
+<tr class="wide"><td class="optsw1">/b</td><td class="sep">:</td><td>指定初始按钮数。<br>
+<span class="fmtlabel">格式</span> : <span class="fmt">/b[</span>水平<span class="fmt">]:[</span>垂直<span class="fmt">]</span><br>
+<span class="fmtlabel">示例</span> : <span class="fmt">/b5:3</span></td></tr>
+
+<tr class="wide"><td class="optsw1">/d</td><td class="sep">:</td><td>使 CLaunch 延迟指定时间后启动（单位为毫秒）。<br>
+<span class="fmtlabel">格式</span> : <span class="fmt">/d[</span>等待时间<span class="fmt">]</span><br>
+<span class="fmtlabel">示例</span> : <span class="fmt">/d3000</span>（延迟 3 秒）</td></tr>
+
+<tr class="wide"><td class="optsw1">/a</td><td class="sep">:</td><td>启用自动隐藏功能。<br>
+通过 /n、/l、/m 或 /s 显示 CLaunch 后，当光标移到窗口外时会自动隐藏。</td></tr>
+
+<tr class="wide"><td class="optsw1">/r</td><td class="sep">:</td><td>清除缓存数据并重新获取图标图像。</td></tr>
+</table>
+</div>
+
+<div class="h2"><img src="images/Dot.png">启动多个 CLaunch 实例</div>
+<div class="p2">
+如果 CLaunch 已经常驻运行，再次启动 CLaunch.exe 时会显示 CLaunch 窗口。（即使处于<b>受限模式</b>或<b>解钩</b>状态，也会强制显示。）<br>
+此时，可以为随后启动的 CLaunch.exe 指定命令行参数 <b>/l、/m、/s、/p、/a</b>。<br>
+</div>
+
+</body>
+</html>

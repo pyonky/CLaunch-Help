@@ -1,0 +1,372 @@
+﻿<html>
+<head>
+<title>项目属性对话框</title>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<link rel="stylesheet" type="text/css" href="help.css">
+</head>
+
+<body>
+
+<div class="h1"><img src="images/Title.png">项目属性对话框</div>
+<div class="p1">
+选择“<b>属性</b>”时显示此对话框。该命令可从<a href="menuItem.htm"><b>项目菜单</b></a>中执行，也可在按住 Alt 键的同时右键点击项目来执行。
+</div>
+
+<div id="itemname">
+	<div class="h2"><img src="images/Dot.png">名称</div>
+	<div class="p2">按钮或菜单项目上显示的文字。</div>
+</div>
+
+<div id="target">
+	<div class="h2"><img src="images/Dot.png">目标</div>
+	<div class="p2">
+	已注册项目的目标文件名。<br>
+	输入文件、文件夹的路径或 URL。<br>
+	可以使用相对于 CLaunch 安装文件夹的相对路径以及环境变量。</div>
+</div>
+
+<div id="parameters">
+	<div class="h2"><img src="images/Dot.png">参数</div>
+	<div class="p2">
+	指定启动程序时的命令行参数。
+
+	<div class="list"><img src="images/Dot_s.png" class="listicon">
+	在程序、文档或 URL 项目的参数中设置 <b>&lt;clipboard&gt;</b>（剪贴板替换标签）后，该部分将被替换为剪贴板中的字符串，并传递给要启动的程序的命令行。<br>
+	例如，创建一个 URL 为“https://www.google.co.jp”、参数为“/search?q=&lt;clipboard&gt;”的项目，当剪贴板中已复制文本时启动该项目，即可将剪贴板文本作为关键词进行 Google 搜索。</div>
+
+	<div class="list"><img src="images/Dot_s.png" class="listicon">
+	只有启用<a href="optFolder.htm"><b>使用替代文件管理器</b></a>设置后，文件夹项目的参数才会生效（该设置位于选项对话框的“<b>文件夹</b>”标签中）；此时，参数字符串将传递给文件管理器的命令行。<br>
+	对于特殊文件夹，请指定“shell:Desktop”（桌面）或“::{450D8FBA-AD25-11D0-98A8-0800361B1103}”（我的文档）等字符串。不过，所使用的文件管理器必须支持这些表示虚拟文件夹的字符串。</div>
+	</div>
+</div>
+
+<div id="workdir">
+	<div class="h2"><img src="images/Dot.png">开始于（子菜单和文件夹除外）</div>
+	<div class="p2">
+	指定启动程序时的当前目录。<br>
+	可以使用相对于 CLaunch 安装文件夹的相对路径以及环境变量。
+	</div>
+</div>
+
+<div id="menuoptions">
+	<div class="h2"><img src="images/Dot.png">菜单选项（仅限子菜单和文件夹）</div>
+	<div class="p2">
+	指定控制子菜单、文件夹内容菜单和菜单型<a href="extSpecialItem.htm">特殊项目</a>显示行为的选项字符串。<br>
+	<img src="images/Go.png"> <a href="extMenuOptions.htm">菜单选项</a>
+	</div>
+</div>
+
+<div id="run">
+	<div class="h2"><img src="images/Dot.png">运行</div>
+	<div class="p2">指定启动程序时的窗口状态。</div>
+</div>
+
+<div id="priority">
+	<div class="h2"><img src="images/Dot.png">优先级</div>
+	<div class="p2">
+	指定启动程序时的优先级。<br>
+	此设置仅适用于程序或文档项目。<br>
+	<div class="list"><img src="images/Dot_s.png" class="listicon">
+	如果启动程序时出现问题，请将其设置为“<b>正常</b>”。</div>
+	<div class="list"><img src="images/Dot_s.png" class="listicon">
+	如果过度使用“<b>实时</b>”或“<b>高</b>”，整体系统性能将会下降。</div>
+	</div>
+</div>
+
+<div id="privilege">
+	<div class="h2"><img src="images/Dot.png">权限级别（Windows Vista 或更高版本）</div>
+	<div class="p2">
+	指定启动程序时的权限级别（UAC 环境中应用程序的权限级别）。<br>
+	默认情况下，启动的应用程序继承 CLaunch 的权限级别。<br>
+	因此，根据启动 CLaunch 时使用的权限级别，此设置的含义如下。
+	</div>
+
+	<div class="p2">
+	<div class="list"><img src="images/Dot_s.png" class="listicon">
+	当 CLaunch 以标准用户身份运行时<br>
+	默认值为“<b>以标准用户身份运行</b>”，程序项目可以选择“<b>以管理员身份运行</b>”。</div>
+	<div class="list"><img src="images/Dot_s.png" class="listicon">
+	当 CLaunch 以管理员身份运行时<br>
+	默认值为“<b>以管理员身份运行</b>”，程序和文档项目可以选择“<b>以标准用户身份运行</b>”。</div>
+	</div>
+</div>
+
+<div id="tooltip">
+	<div class="h2"><img src="images/Dot.png">工具提示</div>
+	<div class="p2">指定光标停留在按钮或菜单项目上时显示的文字。</div>
+</div>
+
+<div id="shortcutkey">
+	<div class="h2"><img src="images/Dot.png">快捷键</div>
+	<div class="p2">
+	设置当包含该项目的页面或子菜单显示时，用于启动项目的键盘操作。<br>
+	输入要分配的按键后，使用右侧的微调按钮设置需要连续按几次才会被识别为快捷键。
+
+	<div class="list"><img src="images/Dot_s.png" class="listicon">
+	无法指定已分配给<a href="useKeyboard.htm">基本操作</a>的按键。</div>
+	<div class="list"><img src="images/Dot_s.png" class="listicon">
+	即使缩小 CLaunch 窗口后某些项目被隐藏在可见区域之外，快捷键仍然有效。</div>
+	</div>
+</div>
+
+<div id="hotkey">
+	<div class="h2"><img src="images/Dot.png">快捷键</div>
+	<div class="p2">
+	设置当 CLaunch 窗口未显示时，用于启动项目的键盘操作。<br>
+	输入要分配的按键后，使用右侧的微调按钮设置需要连续按几次才会被识别为快捷键。
+
+	<div class="list"><img src="images/Dot_s.png" class="listicon">
+	无法指定已分配给<a href="optKeyboard.htm"><b>显示 CLaunch 的快捷键</b></a>的按键。</div>
+	<div class="list"><img src="images/Dot_s.png" class="listicon">
+	如果注册的按键已作为其他项目的快捷键分配，则之前注册的快捷键将被清除。</div>
+	<div class="list"><img src="images/Dot_s.png" class="listicon">
+	请避免将单个字母或数字键用作快捷键，建议与 [Ctrl]、[Alt] 或 [Windows] 键组合使用。（程序也会无条件接受单字符键的注册。）</div>
+	<div class="list"><img src="images/Dot_s.png" class="listicon">
+	快捷键可能与其他应用程序或常驻软件冲突，因此并非所有组合都可用。</div>
+	</div>
+</div>
+
+<div id="mouselaunch">
+	<div class="h2"><img src="images/Dot.png">鼠标启动</div>
+	<div class="p2">
+	设置当 CLaunch 窗口未显示时，用于启动项目的鼠标操作。<br>
+	单击“<b>分配</b>”按钮会显示“<a href="dlgMouseDirect.htm"><b>直接鼠标启动</b></a>”对话框。
+	</div>
+</div>
+
+<br><hr>
+
+<div id="chainlaunch">
+	<div class="h2"><img src="images/Dot.png">链式启动项目</div>
+	<div class="p2">
+	设置启动此项目时要<a href="extChainLaunch.htm">一并启动的项目</a>。<br>
+	单击后会显示“<b>自动启动项目</b>”对话框。
+
+	<div class="list"><img src="images/Dot_s.png" class="listicon">
+	在“<b>自动启动项目</b>”对话框中，单击“<b>添加</b>”按钮后会显示页面名称下拉列表，请选择包含所需项目的页面或子菜单。<br>
+	双击已添加行中“<b>项目</b>”列的单元格，会显示所选页面中的项目下拉列表，请选择所需项目。</div>
+	<div class="list"><img src="images/Dot_s.png" class="listicon">
+	双击已设置启动项目的行中“<b>延迟</b>”列的单元格，可以设置第一个项目启动后到启动附加项目前的等待时间。<br>
+	如果设置为负值，则会在主项目之前启动附加项目。</div>
+	<div class="list"><img src="images/Dot_s.png" class="listicon">
+	可以使用“<b>上移</b>”和“<b>下移</b>”按钮重新排列列表，但不保证项目会按显示顺序启动。</div>
+	</div>
+</div>
+
+<div id="changeicon">
+	<div class="h2"><img src="images/Dot.png">更改图标</div>
+	<div class="p2">
+	指定显示在按钮或菜单项目上的图标和覆盖图标。<br>
+	单击后会显示“<b>图标设置</b>”对话框。
+
+	<div class="list"><img src="images/Dot_s.png" class="listicon">
+	可以将任意 .exe、.dll、.ico 或 .icl 文件指定为图标文件。
+	</div>
+	<div class="list"><img src="images/Dot_s.png" class="listicon">
+	“<b>菜单</b>”预览中显示的图标由子菜单和搜索窗口中的搜索结果列表共用，默认显示 16 x 16 像素的图标。<br>
+	如果启用了<a href="optDesign2.htm"><b>每个视图模式单独设计</b></a>设置，则使用针对视图模式 2 获取的图标图像；该设置位于选项对话框的“<b>设计 2</b>”标签中。
+	</div>
+	<div class="list"><img src="images/Dot_s.png" class="listicon">
+	如果勾选“<b>显示覆盖图标</b>”并指定图标文件，则会在主图标上叠加显示一个附加图标。<br>
+	<img src="images/Go.png"> <a href="extOverlayIcons.htm">覆盖图标</a>
+	</div>
+	</div>
+</div>
+
+<div id="dontupdateicon">
+	<div class="h2"><img src="images/Dot.png">不更新图标</div>
+	<div class="p2">
+	单击“确定”时，不会再次获取图标数据，而是使用缓存的图标图像。此外，运行<a href="extIconRefresh.htm">更新图标图像</a>时，该项目也不会被更新。
+	</div>
+</div>
+
+<div id="showshellmenu">
+	<div class="h2"><img src="images/Dot.png">右键点击时显示外壳菜单</div>
+	<div class="p2">
+	右键点击项目时，将显示外壳菜单，而不是 CLaunch 项目菜单。<br>
+	启用此设置时，请在按住 Shift 键的同时右键点击，以显示项目菜单。
+	</div>
+</div>
+
+<br><hr>
+
+<div id="alreadyrunning">
+	<div class="h2"><img src="images/Dot.png">程序已在运行时的操作（程序或文档）</div>
+	<div class="p2">
+	选择在程序已启动后再次尝试启动它时的行为。<br>
+	实际行为取决于程序，因此可能无法按预期工作。<br>
+	如果启动程序时出现问题，请将其设置为“<b>默认</b>”。
+	</div>
+
+	<div class="p1">
+	<ul class="selection">
+	<li><b>默认</b><br>
+	再次启动同一个程序。
+
+	<li><b>激活</b><br>
+	激活正在运行的程序窗口。
+
+	<li><b>关闭</b><br>
+	关闭正在运行的程序窗口。
+
+	<li><b>什么都不做</b><br>
+	不执行任何操作。<br>
+	通过在高级选项中指定“<b>目标窗口的过滤条件</b>”，可以配置为仅当不存在匹配指定条件的窗口时才启动程序。
+	</ul>
+	</div>
+
+	<div class="p2">
+	<div class="list"><img src="images/Dot_s.png" class="listicon">
+	单击“<b>高级选项</b>”按钮会显示“<a href="dlgMultiplex.htm"><b>已运行程序的高级选项</b></a>”对话框。
+	</div>
+	</div>
+</div>
+
+<div id="autounhook">
+	<div class="h2"><img src="images/Dot.png">自动解钩设置（程序或文档）</div>
+	<div class="p2">
+	显示“<a href="dlgUnhook.htm"><b>自动解钩设置</b></a>”对话框，可配置为在程序启动时自动<a href="extSuspend.htm">解除挂钩</a>，并在程序退出时自动恢复挂钩。
+	</div>
+</div>
+
+<br><hr>
+
+<div id="folderopen">
+	<div class="h2"><img src="images/Dot.png">打开文件夹的方法（文件夹项目）</div>
+	<div class="p2">选择打开文件夹的方式。</div>
+
+	<div class="p1">
+	<ul class="selection">
+	<li><b>打开</b><br>
+	在系统默认的文件夹窗口中打开文件夹。
+
+	<li><b>在资源管理器中打开</b><br>
+	在显示导航窗格的资源管理器中打开文件夹。
+
+	<li><b>作为菜单打开</b><br>
+	以<a href="extFolderMenu.htm">文件夹内容菜单</a>的形式打开文件夹内容。
+	</ul>
+	</div>
+</div>
+
+<div id="autoopenmenu">
+	<div class="h2"><img src="images/Dot.png">鼠标悬停时自动打开菜单（子菜单或文件夹项目）</div>
+	<div class="p2">
+	只需将光标移到子菜单按钮，或打开方式设置为“<b>作为菜单打开</b>”的文件夹按钮上，即可自动打开菜单。<br>
+	自动打开的菜单会在光标移到其他按钮上时自动关闭。<br>
+	自动打开前的等待时间可以在选项对话框的<a href="optMenu.htm"><b>菜单</b></a>中更改。
+
+	<div class="list"><img src="images/Dot_s.png" class="listicon">
+	<b>显示位置</b><br>
+	可以选择自动打开菜单时的显示位置。</div>
+	</div>
+</div>
+
+<br><hr>
+
+<div id="recentitems">
+	<div class="h2"><img src="images/Dot.png">附加选项（特殊项目：最近项目）</div>
+	<div class="p2">
+
+	<div class="list"><img src="images/Dot_s.png" class="listicon">
+	<b>启动上次使用的项目</b><br>
+	单击该项目时，不显示历史记录菜单，而是直接启动上次启动的项目。<br>
+	该项目的图标和工具提示会反映上次启动的项目。</div>
+
+	<div class="list"><img src="images/Dot_s.png" class="listicon">
+	<b>右键点击时显示历史记录菜单</b><br>
+	启用上述选项后，右键点击该项目时将显示历史记录菜单，而不是项目菜单。<br>
+	启用此选项时，若要显示项目菜单，请在按住 Shift 键的同时右键点击。</div>
+
+	<div class="list"><img src="images/Dot_s.png" class="listicon">
+	<b>历史管理</b><br>
+	显示“<a href="dlgHistory.htm"><b>历史管理</b></a>”对话框，用于配置历史记录的保存方式。</div>
+
+	</div>
+</div>
+
+<br><hr>
+
+<div id="lastmenu">
+	<div class="h2"><img src="images/Dot.png">目标菜单（特殊项目：上次显示的菜单）</div>
+	<div class="p2">选择要重新显示的菜单类型。</div>
+
+	<div class="p1">
+	<ul class="selection">
+
+	<li><b>子菜单</b><br>
+	重新显示上次显示的子菜单。<br>
+	不包含作为菜单打开的文件夹。</li>
+
+	<li><b>文件夹内容</b><br>
+	再次打开上次作为菜单打开的文件夹。<br>
+	不包含子菜单。</li>
+
+	<li><b>两个</b><br>
+	无论上次显示的是子菜单还是文件夹内容菜单，都重新显示该菜单。</li>
+
+	</ul>
+	</div>
+</div>
+
+<hr>
+
+<div id="fcm_clipboard">
+	<div class="h2"><img src="images/Dot.png">附加选项（特殊项目：剪贴板文件夹菜单）</div>
+	<div class="p2">
+	<div class="list"><img src="images/Dot_s.png" class="listicon">
+	<b>即使目标是文件夹也打开父文件夹</b><br>
+	如果复制到剪贴板的是文件夹路径，通常该文件夹会作为菜单打开；启用此选项后，将改为打开其父文件夹（上一级）。<br>
+	如果复制的是文件路径，则行为不变。</div>
+	</div>
+</div>
+
+<br><hr>
+
+<div id="suspend_ss">
+	<div class="h2"><img src="images/Dot.png">附加选项（特殊项目：停止屏幕保护程序）</div>
+	<div class="p2">
+	<div class="list"><img src="images/Dot_s.png" class="listicon">
+	<b>当光标离开边缘时恢复</b><br>
+	这是将停止屏幕保护程序功能分配给<a href="optEdge.htm"><b>边缘功能</b></a>时使用的选项。<br>
+	将光标移到屏幕边缘以停止屏幕保护程序后，当光标移开该边缘时，暂停状态便会解除。</div>
+	</div>
+</div>
+
+<br><hr>
+
+<div id="powctrl">
+	<div class="h2"><img src="images/Dot.png">附加选项（电源控制项目）</div>
+	<div class="p2">
+
+	<div class="list"><img src="images/Dot_s.png" class="listicon">
+	<b>请求确认</b><br>
+	开始关机处理前显示确认消息。</div>
+
+	<div class="list"><img src="images/Dot_s.png" class="listicon">
+	<b>强制关机</b><br>
+	不等待运行中的应用程序响应即执行关机。<br>
+	由于不等待应用程序响应，可能会导致未保存的数据丢失等问题。请自行承担风险。</div>
+
+	</div>
+</div>
+
+<br><hr>
+
+<div id="plugin">
+	<div class="h2"><img src="images/Dot.png">插件项目选项（插件项目）</div>
+	<div class="p2">
+
+	<div class="list"><img src="images/Dot_s.png" class="listicon">
+	<b>项目属性</b><br>
+	显示用于配置插件项目设置的对话框。</div>
+
+	<div class="list"><img src="images/Dot_s.png" class="listicon">
+	<b>插件选项</b><br>
+	显示用于配置插件常规设置的对话框。</div>
+
+	</div>
+</div>
+
+</body>
+</html>

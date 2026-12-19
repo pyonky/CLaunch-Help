@@ -1,0 +1,92 @@
+﻿<html>
+<head>
+<title>点击（选项）</title>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<link rel="stylesheet" type="text/css" href="help.css">
+</head>
+
+<body>
+
+<div class="h1"><img src="images/Title.png">点击（选项）</div>
+
+<div class="h2 h2-thin"><img src="images/Dot.png">点击功能</div>
+
+<div class="p2">
+通过点击操作显示 CLaunch 或启动已注册的项目。
+<div class="gap1"><br></div>
+
+<div class="list"><img src="images/Dot_s.png" class="listicon">
+点击顶部的<b>单击</b>、<b>双击</b>、<b>三击</b>、<b>滚轮</b>或<b>按住</b>按钮，可显示相应的点击操作列表。</div>
+
+<div class="list"><img src="images/Dot_s.png" class="listicon">
+点击操作名称旁的 [+] 可展开其有效区域。
+勾选区域旁的复选框，即可允许通过该操作显示 CLaunch。<br>
+如果希望无论光标位于何处都可以显示 CLaunch，请勾选<b>任意位置</b>。</div>
+
+<div class="list"><img src="images/Dot_s.png" class="listicon">
+勾选复选框后，会显示<b>初始页面</b>对话框。请选择希望首先显示的页面。<br>
+如果选择<b>最后显示的页面</b>，则显示 CLaunch 隐藏前所显示的页面。</div>
+
+<div class="list"><img src="images/Dot_s.png" class="listicon">
+如需更改初始页面，请先取消勾选该选项，然后再次勾选以重新打开<b>初始页面</b>对话框。</div>
+
+<div class="list"><img src="images/Dot_s.png" class="listicon">
+如果所需操作已分配给<b>直接鼠标启动</b>，则当前分配将被清除，并重新分配为显示 CLaunch。</div>
+
+<div class="list"><img src="images/Dot_s.png" class="listicon">
+可以为单个项目设置<b>直接鼠标启动</b>，具体可在项目属性对话框的<a href="dlgItemProp.htm#mouselaunch"><b>鼠标启动</b></a>中进行配置。</div>
+</div>
+
+<div class="h2"><img src="images/Dot.png">光标离开窗口时隐藏 CLaunch</div>
+<div class="p2">
+通过点击功能显示 CLaunch 后，当光标离开窗口时，CLaunch 将自动隐藏。
+</div>
+
+<div class="h2"><img src="images/Dot.png">模拟延迟点击</div>
+<div class="p2">
+当滚轮按钮、X1 按钮或 X2 按钮的双击或三击分配了功能，但单击未分配任何功能时，更改其响应方式。<br>
+启用后，单击时不会立即执行系统的默认操作，而是在超过 Windows 双击时间（默认为 500 毫秒）且没有发生第二次点击后，才执行单击操作。（双击时间可在控制面板的鼠标属性中更改。）<br>
+
+例如，将显示 CLaunch 分配给 X1 按钮的双击：<br>
+如果禁用此选项，在浏览器中双击 X1 按钮时，第一次点击会执行“后退”，第二次点击会显示 CLaunch。<br>
+如果启用此选项，先点击一次，然后在 500 毫秒内再次点击才会显示 CLaunch；若 500 毫秒内没有第二次点击，则执行浏览器的“后退”操作。<br>
+
+由于此选项会显著影响操作体验，因此不适用于鼠标左键和右键。
+</div>
+
+<div class="h2"><img src="images/Dot.png">等待双击/三击间隔</div>
+<div class="p2">
+允许为同一鼠标按钮的单击、双击和三击分配不同的功能。<br>
+如果禁用此选项，双击时会在第一次点击时触发单击分配的功能，并在第二次点击时触发双击分配的功能。<br>
+如果启用此选项，第一次点击后，CLaunch 会等待最长 500 毫秒（双击时间）。如果在此期间发生第二次点击，则执行双击分配的功能；如果没有第二次点击，则执行单击分配的功能。<br>
+三击也遵循相同的规则。<br>
+此选项适用于所有鼠标按钮。
+</div>
+
+<div class="h2"><img src="images/Dot.png">光标移动时取消按住操作</div>
+<div class="p2">
+按下鼠标按钮后如果移动光标，则在松开并再次按下该按钮之前，暂不检测按住操作，以防止意外触发。<br>
+如果希望通过长按来显示 CLaunch 以拖放文件，请取消勾选此选项。
+</div>
+
+<div class="h2"><img src="images/Dot.png">使用低级鼠标挂钩</div>
+<div class="p2">
+如果在游戏中出现性能下降，请启用此选项。<br>
+它还可能解决某些窗口上点击功能或<a href="optCircle.htm">旋转功能</a>无法使用的问题。<br>
+</div>
+
+<div class="p2">
+<div class="list"><img src="images/Dot_s.png" class="listicon">
+如果通过 <a href="extClAdmin.htm">ClAdmin</a> 启动，则强制启用此选项。</div>
+
+<div class="list"><img src="images/Dot_s.png" class="listicon">
+在 Windows 2000 之前的操作系统上，此选项不可用。</div>
+</div>
+
+<div class="h2"><img src="images/Dot.png">按住延迟</div>
+<div class="p2">
+指定按下鼠标按钮后，到执行分配给按住操作的功能之间的等待时间。
+</div>
+
+</body>
+</html>

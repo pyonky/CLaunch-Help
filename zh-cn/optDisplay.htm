@@ -1,0 +1,126 @@
+﻿<html>
+<head>
+<title>显示（选项）</title>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<link rel="stylesheet" type="text/css" href="help.css">
+</head>
+
+<body>
+
+<div class="h1"><img src="images/Title.png">显示（选项）</div>
+
+<div class="h2 h2-thin"><img src="images/Dot.png">显示位置</div>
+
+<div class="p2">
+按显示操作类别选择 CLaunch 的初始显示位置。<br>
+从<b>显示 CLaunch 操作</b>下拉列表中选择操作类别，然后从<b>位置</b>列表中选择该操作的初始位置。
+
+<ul class="selection">
+<li><b>围绕光标</b> - 以光标为中心显示 CLaunch。
+<li><b>光标右下</b> - 在光标的右下方显示 CLaunch。
+<li><b>上一个位置</b> - 在隐藏前显示的位置显示 CLaunch。
+<li><b>屏幕中间</b> - 在主显示器的中央显示 CLaunch。
+<li><b>指定坐标</b> - 在下方指定的坐标处显示 CLaunch。
+</ul>
+<div class="gap1"><br></div>
+
+<div class="list"><img src="images/Dot_s.png" class="listicon">
+<b>X 坐标、Y 坐标</b><br>
+如果选择了<b>指定坐标</b>，请使用显示器的 X、Y 坐标指定 CLaunch 的显示位置。<br>
+这些坐标应用于所有显示操作。无法为每个操作类别分别指定不同的坐标。
+</div>
+</div>
+
+<br><hr>
+
+<div class="h2"><img src="images/Dot.png">总在最前面</div>
+<div class="p2">
+将 CLaunch 窗口显示在所有其他窗口之上。
+<div class="gap1"><br></div>
+
+<div class="list"><img src="images/Dot_s.png" class="listicon">
+<b>仅在固定时</b><br>
+当<a href="extPin.htm">固定 CLaunch</a> 时，它保持在最前面。取消固定后，将解除总在最前面的状态。
+</div>
+</div>
+
+<br><hr>
+
+<div class="h2"><img src="images/Dot.png">待机位置</div>
+<div class="p2">
+用于使 CLaunch 始终在屏幕上可见的设置。<br>
+勾选<b>始终显示 CLaunch</b>，然后从<b>位置</b>列表中选择所需位置。
+
+<div class="list"><img src="images/Dot_s.png" class="listicon">
+执行分配为显示 CLaunch 的操作（例如点击功能或快捷键）时，CLaunch 会移动到该操作对应的位置并变为活动状态。
+</div>
+
+<div class="list"><img src="images/Dot_s.png" class="listicon">
+当光标离开窗口或 CLaunch 变为非活动状态时，它会返回待机位置。
+</div>
+
+<div class="list"><img src="images/Dot_s.png" class="listicon">
+如果点击关闭按钮或按 Esc 键，CLaunch 将隐藏。
+</div>
+</div>
+
+<br><hr>
+
+<div class="h2"><img src="images/Dot.png">工具提示</div>
+<div class="p2">
+如果勾选了<b>显示工具提示</b>，当光标停留在已注册项目上时会显示工具提示。
+<div class="gap1"><br></div>
+
+<div class="list"><img src="images/Dot_s.png" class="listicon">
+<b>包含标签</b><br>
+当光标停留在页面标签上时，在工具提示中显示页面名称。
+</div>
+<div class="gap1"><br></div>
+
+<div class="list"><img src="images/Dot_s.png" class="listicon">
+<b>气球形状</b><br>
+以气球样式显示工具提示。
+</div>
+<div class="gap1"><br></div>
+
+<div class="list"><img src="images/Dot_s.png" class="listicon">
+<b>延迟</b><br>
+指定在显示工具提示之前，光标必须保持静止的时间。
+</div>
+<div class="gap1"><br></div>
+
+<div class="list"><img src="images/Dot_s.png" class="listicon">
+<b>最大宽度</b><br>
+将工具提示的宽度限制为指定值，并对超出宽度的文本进行换行。<br>
+但是，如果工具提示中包含比指定宽度更长的单词，则工具提示的宽度会扩展以容纳该单词。<br>
+指定 <b>0</b> 表示不限制宽度。
+</div>
+</div>
+
+<br><hr>
+
+<div class="h2"><img src="images/Dot.png">托盘图标</div>
+<div class="p2">
+如果不想在任务栏托盘中显示图标，请取消勾选<b>显示托盘图标</b>。
+<div class="gap1"><br></div>
+
+<div class="list"><img src="images/Dot_s.png" class="listicon">
+<b>使用替代图标</b><br>
+可以更改任务栏托盘中显示的图标。<br>
+请指定包含至少五个 16 x 16 像素图标的 DLL 或 ICL 文件。<br>
+文件中图标索引与显示图标之间的对应关系如下。<br>
+动画帧数取决于文件中包含的图标数量。
+</div>
+<div class="gap1"><br></div>
+
+<table class="exmtbl">
+<tr><td class="exmhead2">0</td><td>: 正常状态</td></tr>
+<tr><td class="exmhead2">1</td><td>: 受限模式 / 已释放挂钩</td></tr>
+<tr><td class="exmhead2">2</td><td>: 屏幕保护程序已停止</td></tr>
+<tr><td class="exmhead2">3 ~</td><td>: 动画的第 1 帧及后续帧</td></tr>
+</table>
+
+</div>
+
+</body>
+</html>

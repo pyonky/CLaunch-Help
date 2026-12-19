@@ -1,0 +1,81 @@
+﻿<html>
+<head>
+<title>临时禁用 CLaunch 功能</title>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<link rel="stylesheet" type="text/css" href="help.css">
+</head>
+
+<body>
+
+<div class="h1"><img src="images/Title.png">临时禁用 CLaunch 功能</div>
+
+<div class="p1">
+玩游戏或观看视频等情况下，如果 CLaunch 影响到操作，可以使用以下方法临时禁用其功能。<br>
+</div>
+
+<div class="h2"><img src="images/Dot.png">受限模式</div>
+
+<div class="p2">
+使用受限模式可以随时禁用 CLaunch 的功能。<br>
+启用受限模式时要禁用的功能，可在“<b><a href="optDisable.htm">在受限模式下要禁用的功能</a></b>”（选项对话框的<b>禁用</b>标签）中设置。<br>
+
+<div class="list"><img src="images/Dot_s.png" class="listicon">
+要进入受限模式，请选择<b>受限模式</b>（位于<b><a href="menuMain.htm">主菜单</a></b>），或双击任务栏托盘图标 <img src="images/CLTray.ico">。<br>
+启用受限模式后，托盘图标会变为 <img src="images/CLStop.ico">。
+</div>
+
+<div class="list"><img src="images/Dot_s.png" class="listicon">
+要退出受限模式，请再次从<b>主菜单</b>中选择<b>受限模式</b>，或双击托盘图标。<br>
+如果托盘图标被隐藏而无法关闭受限模式，可以<a href="extStartupOption.htm">再次启动 CLaunch.exe</a>，以强制显示窗口。
+</div>
+
+<div class="list"><img src="images/Dot_s.png" class="listicon">
+将<a href="extSpecialItem.htm"><b>受限模式</b>特殊项目</a>注册到按钮并为其分配<a href="dlgItemProp.htm#hotkey">快捷键</a>（位于<b>项目属性</b>）后，就可以使用快捷键切换受限模式。
+此时，请务必取消选中<b>快捷键</b>，该选项位于选项对话框“<b><a href="optDisable.htm">在受限模式下要禁用的功能</a></b>”的<b>禁用</b>标签中。
+</div>
+
+</div>
+
+<div class="h2"><img src="images/Dot.png">全屏应用程序活动时禁用</div>
+
+<div class="p2">
+当全屏应用程序处于活动状态时，可以自动禁用选定的功能。<br>
+全屏应用程序活动时要禁用的功能，可在“<b><a href="optDisable.htm">在全屏应用程序活动时禁用的功能</a></b>”（选项对话框的<b>禁用</b>标签）中设置。<br>
+<div class="gap1"><br></div>
+
+<div class="note">
+* 根据应用程序的不同，可能无法正确检测全屏状态。
+</div>
+
+</div>
+
+<div class="h2"><img src="images/Dot.png">特定应用程序活动时禁用</div>
+
+<div class="p2">
+当指定的应用程序处于活动状态时，可以自动禁用选定的功能。<br>
+特定应用程序活动时要禁用的功能，可在“<b><a href="optDisable.htm">要为特定应用程序禁用的设置</a></b>”（选项对话框的<b>禁用</b>标签）中设置。
+</div>
+
+<div class="h2"><img src="images/Dot.png">解钩</div>
+
+<div class="p2">
+如果受限模式在某些应用程序（如游戏）中无法正常工作，可以临时解钩，从而强制禁用 CLaunch 的功能。<br>
+在启动应用程序之前解钩，还可能有助于解决游戏性能下降、启动时报错或被误判为作弊工具等问题。<br>
+解钩期间，无法通过鼠标操作或快捷键显示 CLaunch，也无法直接启动已注册的项目。使用完受影响的应用程序后，请务必恢复挂钩。<br>
+
+<div class="list"><img src="images/Dot_s.png" class="listicon">
+要解钩，请从<b><a href="menuMain.htm">主菜单</a></b>中选择<b>解除挂钩</b>。解钩期间，任务栏托盘图标会变为 <img src="images/CLStop.ico">。
+</div>
+
+<div class="list"><img src="images/Dot_s.png" class="listicon">
+再次从<b>主菜单</b>中选择<b>解除挂钩</b>即可恢复挂钩。<br>
+如果托盘图标被隐藏而无法恢复挂钩，可以<a href="extStartupOption.htm">再次启动 CLaunch.exe</a>，以强制显示窗口。
+</div>
+
+<div class="list"><img src="images/Dot_s.png" class="listicon">
+在<a href="dlgItemProp.htm#autounhook"><b>自动解钩设置</b></a>（<b>项目属性</b>）中，可以设置启动程序之前自动解除挂钩。<br>
+还可以设置在所启动的程序或指定的程序退出时自动恢复挂钩。
+</div>
+
+</body>
+</html>

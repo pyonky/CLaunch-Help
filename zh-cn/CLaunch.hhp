@@ -1,0 +1,16 @@
+[OPTIONS]
+Compatibility=1.1 or later
+Compiled file=CLaunch_zh-cn.chm
+Contents file=CLaunch.hhc
+Default Window=CLaunch
+Default topic=fstOverview.htm
+Display compile progress=No
+Full-text search=Yes
+Index file=CLaunch.hhk
+Language=0x804 中文 (中国)
+
+[WINDOWS]
+CLaunch="CLaunch 帮助","CLaunch.hhc","CLaunch.hhk","fstOverview.htm",,,,,,0x2520,,0x300e,,,,,,,,0
+
+
+[INFOTYPES]

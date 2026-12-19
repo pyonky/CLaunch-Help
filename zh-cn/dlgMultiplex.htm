@@ -1,0 +1,117 @@
+﻿<html>
+<head>
+<title>已运行程序的高级选项对话框</title>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<link rel="stylesheet" type="text/css" href="help.css">
+</head>
+
+<body>
+
+<div class="h1"><img src="images/Title.png">已运行程序的高级选项对话框</div>
+
+<div class="p1">
+在已注册程序或文档项目的“<b>项目属性</b>”对话框中，单击“<a href="dlgItemProp.htm#alreadyrunning"><b>程序已在运行时的操作</b></a>”对应的“<b>高级选项</b>”按钮时显示此对话框。
+</div>
+
+<div class="h2"><img src="images/Dot.png">程序已在运行时的操作</div>
+<div class="p2">
+选择在程序已启动后再次尝试启动它时的行为。<br>
+实际行为取决于程序，因此可能无法按预期工作。<br>
+如果启动程序时出现问题，请将其设置为“<b>默认</b>”。
+</div>
+
+<div class="p1">
+<ul class="selection">
+<li><b>默认</b><br>
+再次启动同一个程序。
+
+<li><b>激活</b><br>
+激活正在运行的程序窗口。
+
+<li><b>关闭</b><br>
+关闭正在运行的程序窗口。
+
+<li><b>不执行任何操作</b><br>
+不执行任何操作。<br>
+通过指定“<b>目标窗口的过滤条件</b>”，可以配置为仅当不存在匹配指定条件的窗口时才启动程序。
+</ul>
+</div>
+<div class="gap1"><br></div>
+
+<div class="p2">
+<div class="list"><img src="images/Dot_s.png" class="listicon">
+<b>显示隐藏窗口（选择“<b>激活</b>”时）</b><br>
+如果待激活的目标窗口处于隐藏状态，则将其设为可见。<br>
+这对于最小化到任务栏托盘的应用程序很有用，但有意隐藏的窗口也可能会显示出来。<br>
+因此，启用此选项时，请根据需要设置“<b>目标窗口的过滤条件</b>”。
+</div>
+<div class="gap1"><br></div>
+
+<div class="list"><img src="images/Dot_s.png" class="listicon">
+<b>强制终止进程（选择“<b>关闭</b>”时）</b><br>
+强制终止无法通过正常步骤关闭的窗口。<br>
+强制终止可能导致数据损坏或数据丢失。请自行承担风险。
+</div>
+<div class="gap1"><br></div>
+
+<div class="list"><img src="images/Dot_s.png" class="listicon">
+<b>将目标限制为从此项目启动的进程</b><br>
+将目标限制为此对话框所配置项目打开的窗口。<br>
+未启用时，包括从资源管理器等启动的进程在内，所有窗口都会成为目标。<br>
+如果已注册的程序是以管理员权限启动的，则忽略此选项。
+</div>
+<div class="gap1"><br></div>
+
+<div class="list"><img src="images/Dot_s.png" class="listicon">
+<b>将目标更改为指定的程序</b><br>
+将操作目标从此对话框所配置项目启动的程序，更改为另一个程序。<br>
+此选项适用于一种特殊的应用程序配置：首先启动的程序会再启动另一个程序作为次级启动。
+</div>
+
+</div>
+
+<br><hr>
+
+<div class="h2"><img src="images/Dot.png">目标窗口的过滤条件</div>
+
+<div class="p2">
+配置目标窗口的过滤条件。
+</div>
+
+<div class="p1">
+<ul class="selection">
+<li><b>将由此程序创建的所有窗口作为目标</b><br>
+不进行过滤。
+
+<li><b>限制为符合以下条件的窗口</b><br>
+不符合所指定窗口标题和窗口类条件的窗口将不作为目标。
+
+<li><b>排除符合以下条件的窗口</b><br>
+符合所指定窗口标题和窗口类条件的窗口将不作为目标。
+</ul>
+</div>
+<div class="gap1"><br></div>
+
+<div class="p2">
+<div class="list"><img src="images/Dot_s.png" class="listicon">
+选中列表中的空行后，在“<b>窗口标题</b>”或“<b>窗口类</b>”中输入条件，即可自动将其注册为过滤条件。
+</div>
+
+<div class="list"><img src="images/Dot_s.png" class="listicon">
+单击“<b>现有窗口</b>”按钮可显示正在运行的应用程序列表。选择目标应用程序并单击“确定”按钮，即可获取其信息。<br>
+如果在列表中找不到目标应用程序，请单击“<b>窗口查找器</b>”按钮，然后单击目标应用程序窗口的任意位置，即可自动选中列表中的对应项目。<br>
+如果设置了多个条件，则只有匹配所有条件的窗口才会成为目标，因此请删除不必要的条件并将其留空。
+</div>
+
+<div class="list"><img src="images/Dot_s.png" class="listicon">
+“<b>窗口标题</b>”按部分匹配判定，“<b>窗口类</b>”按前缀匹配判定。
+</div>
+
+<div class="list"><img src="images/Dot_s.png" class="listicon">
+如需添加其他条件，请重新选择空行，然后输入新条件。
+</div>
+
+</div>
+
+</body>
+</html>

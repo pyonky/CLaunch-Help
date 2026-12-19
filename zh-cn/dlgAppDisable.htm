@@ -1,0 +1,52 @@
+﻿<html>
+<head>
+<title>要为特定应用程序禁用的设置对话框</title>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<link rel="stylesheet" type="text/css" href="help.css">
+</head>
+
+<body>
+
+<div class="h1"><img src="images/Title.png">要为特定应用程序禁用的设置对话框</div>
+
+<div class="p1">
+在选项对话框的“<b>禁用</b>”标签中，单击“<a href="optDisable.htm"><b>要为特定应用程序禁用的设置</b></a>”对应的“<b>配置</b>”按钮时，将显示此对话框。<br>
+可以配置指定应用程序处于活动状态时要禁用的功能。
+
+<div class="gap1"><br></div>
+
+<div class="list"><img src="images/Dot_s.png" class="listicon">
+选中上方列表中的空行后，在“<b>窗口标题</b>”、“<b>窗口类</b>”或“<b>文件名</b>”中输入条件，即可自动将其注册为禁用目标。<br>
+使用下方区域中的复选框，选择目标应用程序处于活动状态时要禁用的功能。
+</div>
+
+<div class="list"><img src="images/Dot_s.png" class="listicon">
+单击“<b>现有窗口</b>”按钮可显示正在运行的应用程序列表。选择目标应用程序并单击“确定”按钮，即可获取其信息。<br>
+如果在列表中找不到目标应用程序，请单击“<b>窗口查找器</b>”按钮，然后单击目标应用程序窗口的任意位置，即可自动选中列表中的对应项目。<br>
+如果设置了多个条件，则只有匹配所有条件的窗口才会成为目标，因此请删除不必要的条件并将其留空。
+</div>
+
+<div class="list"><img src="images/Dot_s.png" class="listicon">
+要添加其他应用程序作为目标，请重新选择空行，然后输入新的条件。
+</div>
+
+<div class="list"><img src="images/Dot_s.png" class="listicon">
+“<b>窗口标题</b>”按部分匹配判定，“<b>窗口类</b>”按前缀匹配判定。
+</div>
+
+<div class="list"><img src="images/Dot_s.png" class="listicon">
+“<b>文件名</b>”的行为取决于指定的是完整路径、仅文件名还是文件夹路径。<br>
+如果指定完整路径或仅文件名，则按完全匹配判定。如果指定文件夹路径，则按前缀匹配判定，因此指定文件夹下的所有程序都会成为禁用目标。
+<div class="gap1"><br></div>
+
+<table class="exmtbl">
+<tr><td class="exmhead">示例 1)</td><td>如果指定“C:\games\main\abc.exe”，则“C:\games\main\abc.exe”会成为禁用目标，而“C:\games\sub\abc.exe”会被排除。</td></tr>
+<tr><td class="exmhead">示例 2)</td><td>如果指定“abc.exe”，则“C:\games\main\abc.exe”和“C:\games\sub\abc.exe”都会成为禁用目标。</td></tr>
+<tr><td class="exmhead">示例 3)</td><td>如果指定“C:\games”，则“C:\games\main\abc.exe”、“C:\games\sub\abc.exe”和“C:\games\sub\xyz.exe”都会成为禁用目标。</td></tr>
+</table>
+</div>
+
+</div>
+
+</body>
+</html>

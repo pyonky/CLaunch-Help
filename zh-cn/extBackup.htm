@@ -1,0 +1,69 @@
+﻿<html>
+<head>
+<title>备份设置</title>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<link rel="stylesheet" type="text/css" href="help.css">
+</head>
+
+<body>
+
+<div class="h1"><img src="images/Title.png">备份设置</div>
+
+<div class="h2 h2-thin"><img src="images/Dot.png">备份所有设置</div>
+<div class="p2">
+可以一次性备份项目注册数据、选项设置和设计设置。<br>
+建议定期备份设置，以防意外问题。<br>
+将环境迁移到其他计算机时，此功能也非常实用。<br>
+
+<div class="list"><img src="images/Dot_s.png" class="listicon">
+要备份设置，请选择
+<b>维护</b> &gt; <b>备份设置</b>
+（位于<a href="menuMain.htm"><b>主菜单</b></a>），
+然后指定备份文件的保存位置。<br>
+备份会生成单个 INI 文件，其中包含所有设置数据，也包括设计设置。
+</div>
+
+<div class="list"><img src="images/Dot_s.png" class="listicon">
+还可以定期自动备份设置。
+自动备份可在选项对话框的
+<a href="optOther.htm"><b>其他</b></a>标签中配置。
+</div>
+</div>
+
+
+<div class="h2"><img src="images/Dot.png">备份设计设置</div>
+<div class="p2">
+也可以单独备份设计设置。<br>
+
+<div class="list"><img src="images/Dot_s.png" class="listicon">
+要备份设计设置，请选择
+<b>维护</b> &gt; <b>备份设计</b>
+（位于<a href="menuMain.htm"><b>主菜单</b></a>），
+然后指定备份文件的保存位置。
+</div>
+
+<div class="list"><img src="images/Dot_s.png" class="listicon">
+如果在备份设计设置后又添加了页面，随后再从备份还原设计，
+新添加页面的设计会重置为默认设置。
+</div>
+</div>
+
+<div class="h2"><img src="images/Dot.png">从备份还原</div>
+<div class="p2">
+可以按照以下步骤从备份文件还原设置。
+</div>
+
+<div class="gap2">
+<div class="p1">
+<ol>
+<li>如果备份文件名不是 <b>CLaunch.ini</b>，请将其重命名为 <b>CLaunch.ini</b>。（如果是设计设置备份，请将文件重命名为 <b>Design.ini</b>。）</li>
+<li>从<a href="menuMain.htm"><b>主菜单</b></a>中选择 <b>维护</b> &gt; <b>打开数据文件夹</b>，即可打开保存设置数据的文件夹。</li>
+<li>从<a href="menuMain.htm"><b>主菜单</b></a>中选择<b>退出</b>，结束 CLaunch。</li>
+<li>用备份文件覆盖数据文件夹中的现有文件。</li>
+<li>启动 CLaunch。</li>
+</ol>
+</div>
+</div>
+
+</body>
+</html>

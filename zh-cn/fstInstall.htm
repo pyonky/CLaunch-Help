@@ -1,0 +1,72 @@
+﻿<html>
+<head>
+<title>安装与卸载</title>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<link rel="stylesheet" type="text/css" href="help.css">
+</head>
+
+<body>
+
+<div class="h1"><img src="images/Title.png">安装与卸载</div>
+
+<div class="h2 h2-thin"><img src="images/Dot.png">自动安装</div>
+<div class="p2">
+双击下载的自解压压缩包以启动 <b>Setup.exe</b> 并开始安装。
+安装完成后，CLaunch 会自动启动，系统托盘中会出现一个托盘图标
+<img src="images/CLTray.ico">。<br>
+如果将 CLaunch 注册到启动项中，则下次启动 Windows 时它会自动运行。<br>
+
+<div class="list"><img src="images/Dot_s.png" class="listicon">
+如果在将 CLaunch 注册到启动项时勾选<b><a href="extClAdmin.htm">使用 ClAdmin 启动</a></b>，
+那么用于显示 CLaunch 或启动应用程序的鼠标操作和快捷键，在以管理员权限运行的应用程序中也会生效。
+</div>
+
+</div>
+
+<div class="h2"><img src="images/Dot.png">手动安装</div>
+<div class="p2">
+将下载的 ZIP 压缩包解压到任意文件夹，然后运行 <b>CLaunch.exe</b> 即可立即开始使用。<br>
+如果要将 CLaunch 安装到 U 盘等可移动存储介质中，请使用此方法。<br>
+手动安装到固定磁盘时，请根据需要创建 <b>CLaunch.exe</b> 的快捷方式并将其注册到启动项中。<br>
+</div>
+
+<div class="h2"><img src="images/Dot.png">更新</div>
+<div class="p2">
+从旧版本更新时，请务必执行覆盖安装。<br>
+如果卸载旧版本，所有已注册的项目和配置数据都将被删除。<br>
+</div>
+
+<div class="h2"><img src="images/Dot.png">卸载</div>
+<div class="p2">
+如果使用自动安装程序安装了 CLaunch，它会被注册到控制面板的
+<b>程序和功能</b>中。
+从列表中选择 <b>CLaunch</b>，然后选择<b>卸载或更改</b>即可自动将其删除。<br>
+如果手动安装了 CLaunch，请删除整个文件夹，这样会一并删除解压出的文件以及运行时创建的数据文件。<br>
+</div>
+
+<div class="h2"><img src="images/Dot.png">数据文件夹位置</div>
+<div class="p2">
+数据文件夹的位置取决于 CLaunch 的安装文件夹。<br>
+<div class="gap2"><br></div>
+
+如果安装在受 UAC 写入限制的文件夹中（例如 <b>C:\Program Files</b>）：<br>
+&emsp;多用户模式（默认） &nbsp;&nbsp;&nbsp;-&gt; C:\Users\Username\AppData\Roaming\CLaunch<br>
+&emsp;单用户模式（可选） -&gt; C:\ProgramData\CLaunch<br>
+<div class="gap2"><br></div>
+
+如果安装在没有写入限制的文件夹中：<br>
+&emsp;CLaunch 安装目录下的 <b>Data</b> 文件夹<br>
+</div>
+
+<div class="h2"><img src="images/Dot.png">注册表</div>
+<div class="p2">
+CLaunch 不使用注册表。<br>
+不过，使用自动安装时，卸载信息会注册到以下位置：<br>
+<div class="gap1"><br></div>
+<b>[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Uninstall]</b><br>
+<div class="gap1"><br></div>
+该信息会在卸载时被删除。<br>
+</div>
+
+</body>
+</html>

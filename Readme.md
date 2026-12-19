@@ -14,6 +14,10 @@ https://pyonky.github.io/CLaunch-Help/en/
 
 https://pyonky.github.io/CLaunch-Help/ja/
 
+### Chinese (Simplified)
+
+https://pyonky.github.io/CLaunch-Help/zh-cn/
+
 ## Repository Structure
 
 ```text
@@ -31,6 +35,9 @@ en/
 ja/
     ...
 
+zh-cn/
+    ...
+
 tools/
     hhc_to_toc.py
 ```
@@ -45,6 +52,8 @@ Example:
 python tools/hhc_to_toc.py en/CLaunch.hhc en/toc.html --encoding cp1252 --title "CLaunch Help" --lang en
 
 python tools/hhc_to_toc.py ja/CLaunch.hhc ja/toc.html --encoding cp932 --title "CLaunch Help" --lang ja
+
+python tools/hhc_to_toc.py zh-cn/CLaunch.hhc zh-cn/toc.html --encoding cp936 --title "CLaunch 帮助" --lang zh-CN
 ```
 
 ## Character Encoding

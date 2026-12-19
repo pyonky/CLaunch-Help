@@ -1,0 +1,171 @@
+﻿<html>
+<head>
+<title>菜单（选项）</title>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<link rel="stylesheet" type="text/css" href="help.css">
+</head>
+
+<body>
+
+<div class="h1"><img src="images/Title.png">菜单（选项）</div>
+
+<div class="h2 h2-thin"><img src="images/Dot.png">限制</div>
+
+<div class="p2">
+设置显示<a href="useSubmenu.htm">子菜单</a>和<a href="extFolderMenu.htm">文件夹内容菜单</a>时使用的各项限制。<br>
+除这些设置外，还可以在<b>项目属性</b>对话框的<a href="dlgItemProp.htm#menuoptions"><b>菜单选项</b></a>中为单个项目设置限制。<br>
+除<b>列数</b>外，对于其他所有项目，指定 <b>0</b> 表示无限制。
+</div>
+<div class="gap1"><br></div>
+
+<div class="p2">
+<div class="list"><img src="images/Dot_s.png" class="listicon">
+<b>项目数</b>（仅用于文件夹内容菜单）<br>
+限制文件夹内容菜单中显示的文件数量。<br>
+减小此值可以缩短菜单出现所需的时间。
+</div>
+<div class="gap1"><br></div>
+
+<div class="list"><img src="images/Dot_s.png" class="listicon">
+<b>列宽</b><br>
+限制每个菜单列的宽度。<br>
+如果文件名超出指定宽度，名称末尾将被截断。
+</div>
+<div class="gap1"><br></div>
+
+<div class="list"><img src="images/Dot_s.png" class="listicon">
+<b>行数</b><br>
+限制单列中可显示的最大行数。
+</div>
+<div class="gap1"><br></div>
+
+<div class="list"><img src="images/Dot_s.png" class="listicon">
+<b>列数</b><br>
+指定菜单的最大列数。<br>
+如果将其设置为 <b>2</b> 或更高，且文件数量超过<b>行数</b>，则会显示额外的列。
+</div>
+</div>
+
+<br><hr>
+
+<div class="h2"><img src="images/Dot.png">鼠标悬停时自动打开菜单的延迟</div>
+<div class="p2">
+指定光标停留在按钮上多久后自动打开菜单，单位为毫秒。
+</div>
+<div class="gap1"><br></div>
+
+<div class="p2">
+<div class="list"><img src="images/Dot_s.png" class="listicon">
+<b>项目设置为自动打开时</b><br>
+应用于在<b>项目属性</b>对话框的<b>打开文件夹的方法</b>中启用了<a href="dlgItemProp.htm#autoopenmenu"><b>鼠标悬停时自动打开菜单</b></a>的项目。
+</div>
+<div class="gap1"><br></div>
+
+<div class="list"><img src="images/Dot_s.png" class="listicon">
+<b>拖动文件时</b><br>
+拖动文件时，光标移动到按钮上后到开始自动打开菜单之前的延迟时间。
+</div>
+</div>
+
+<br><hr>
+
+<div class="h2"><img src="images/Dot.png">滚动</div>
+<div class="p2">
+如果菜单项目总数超出可见区域，可以通过滚动访问隐藏的项目。
+</div>
+<div class="gap1"><br></div>
+
+<div class="p2">
+<div class="list"><img src="images/Dot_s.png" class="listicon">
+<b>自动滚动启动延迟</b><br>
+指定按住滚动按钮后，到开始自动滚动之前的延迟时间，单位为毫秒。<br>
+此设置也适用于通过鼠标悬停触发的自动滚动。
+</div>
+<div class="gap1"><br></div>
+
+<div class="list"><img src="images/Dot_s.png" class="listicon">
+<b>自动滚动间隔</b><br>
+指定持续按住滚动按钮时的自动滚动间隔，单位为毫秒。<br>
+此设置也适用于通过鼠标悬停触发的自动滚动。
+</div>
+<div class="gap1"><br></div>
+
+<div class="list"><img src="images/Dot_s.png" class="listicon">
+<b>滚动行数</b><br>
+以单列方式显示菜单时，每次操作滚动的行数。<br>
+以多列方式显示菜单时，无论此设置如何，都会水平滚动一列。
+</div>
+<div class="gap1"><br></div>
+
+<div class="list"><img src="images/Dot_s.png" class="listicon">
+<b>鼠标悬停在滚动按钮上时自动滚动</b><br>
+将光标移到菜单的滚动按钮上时开始自动滚动。<br>
+拖动文件时，无论此设置如何，都会启用鼠标悬停自动滚动。
+</div>
+</div>
+
+<br><hr>
+
+<div class="h2"><img src="images/Dot.png">显示设置</div>
+<div class="p2">
+<div class="list"><img src="images/Dot_s.png" class="listicon">
+<b>图标大小</b><br>
+指定菜单图标的显示大小。
+</div>
+<div class="gap1"><br></div>
+
+<div class="list"><img src="images/Dot_s.png" class="listicon">
+<b>使用超大系统图标（不推荐）</b><br>
+当为上面的<b>图标大小</b>选项指定较大的值时，文件夹内容菜单中显示的图标将从 256 x 256 像素的 Windows 系统图像列表中获取。<br>
+在系统图像列表中注册了高分辨率图标的文件会以平滑的图像显示。但是，对于其他文件，可能会显示极小的图标。因此，除非特别希望优先显示高分辨率图标，否则通常建议保持禁用此选项。<br>
+此选项仅适用于文件夹内容菜单，不会影响子菜单的显示。
+</div>
+<div class="gap1"><br></div>
+
+<div class="list"><img src="images/Dot_s.png" class="listicon">
+<b>显示工具提示</b><br>
+当光标移到菜单项目上时显示工具提示。<br>
+菜单显示后，也可以使用<a href="useKeyboard.htm">快捷键</a>打开或关闭工具提示。
+</div>
+<div class="gap1"><br></div>
+
+<div class="list"><img src="images/Dot_s.png" class="listicon">
+<b>在后台加载图标</b>（仅用于文件夹内容菜单）<br>
+菜单显示后，逐步获取并显示图标。<br>
+这可以略微缩短菜单出现所需的时间。
+</div>
+<div class="gap1"><br></div>
+
+<div class="list"><img src="images/Dot_s.png" class="listicon">
+<b>菜单字体</b><br>
+更改菜单项目使用的字体。
+</div>
+<div class="gap1"><br></div>
+
+<div class="note">
+* 图标大小、使用超大系统图标和菜单字体设置也适用于<a href="extSearchItem.htm">搜索窗口</a>中的结果项目。
+</div>
+
+</div>
+
+<br><hr>
+
+<div class="h2"><img src="images/Dot.png">键盘操作</div>
+<div class="p2">
+<div class="list"><img src="images/Dot_s.png" class="listicon">
+<b>输入项目名称时的项目选择超时</b><br>
+通过输入名称选择菜单项目时，指定按键之间允许的最大间隔，单位为毫秒。
+</div>
+<div class="gap1"><br></div>
+
+<div class="list"><img src="images/Dot_s.png" class="listicon">
+<b>使用键盘操作光标下的菜单</b><br>
+即使子菜单处于打开状态，也可以使用键盘操作光标下的菜单。<br>
+如果禁用此选项，键盘操作始终针对最深层（最低层）的菜单。<br>
+即使启用此选项，使用方向键选择项目以及打开/关闭子菜单时，仍然始终针对最深层菜单。<br>
+使用键盘执行上述任一选择操作后，所有键盘操作都会切回最深层菜单，直到再次使用鼠标选择项目为止。
+</div>
+</div>
+
+</body>
+</html>

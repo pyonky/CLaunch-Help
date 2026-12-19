@@ -1,0 +1,108 @@
+﻿<html>
+<head>
+<title>菜单选项</title>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<link rel="stylesheet" type="text/css" href="help.css">
+</head>
+
+<body>
+
+<div class="h1"><img src="images/Title.png">菜单选项</div>
+<div class="p1">
+要更改菜单的行为，可填写<a href="dlgItemProp.htm#menuoptions"><b>菜单选项</b></a>（位于子菜单和文件夹项目的<b>项目属性</b>对话框中从上往下第四个输入框）。<br>
+指定多个词时，请用空格分隔。
+</div>
+
+<div class="h2"><img src="images/Dot.png">子菜单和文件夹内容菜单的通用选项</div>
+<div class="gap1"><br></div>
+
+<div class="p2">
+<table class="opttbl">
+<tr class="wide"><td class="optsw1">/w</td><td class="sep">:</td><td>限制菜单项目的宽度。此选项优先于<b>列宽</b>设置（位于选项对话框的<a href="optMenu.htm"><b>菜单</b></a>标签）。<br>
+<span class="fmtlabel">格式</span> : <span class="fmt">/w[</span>列宽<span class="fmt">]</span></td></tr>
+<tr class="wide"><td class="optsw1">/r</td><td class="sep">:</td><td>限制菜单的行数。此选项优先于<b>行数</b>设置（位于选项对话框的<a href="optMenu.htm"><b>菜单</b></a>标签）。<br>
+<span class="fmtlabel">格式</span> : <span class="fmt">/r[</span>行数<span class="fmt">]</span></td></tr>
+<tr class="wide"><td class="optsw1">/c</td><td class="sep">:</td><td>指定菜单的列数。此选项优先于<b>列数</b>设置（位于选项对话框的<a href="optMenu.htm"><b>菜单</b></a>标签）。<br>
+<span class="fmtlabel">格式</span> : <span class="fmt">/c[</span>列数<span class="fmt">]</span></td></tr>
+<tr class="wide"><td class="optsw1">/t</td><td class="sep">:</td><td>当光标位于菜单项目上时显示工具提示。此选项优先于<b>显示工具提示</b>设置（位于选项对话框的<a href="optMenu.htm"><b>菜单</b></a>标签）。</td></tr>
+<tr class="wide"><td class="optsw1">/is</td><td class="sep">:</td><td>指定菜单图标的显示尺寸。此选项优先于<b>图标大小</b>设置（位于选项对话框的<a href="optMenu.htm"><b>菜单</b></a>标签）。<br>
+<span class="fmtlabel">格式</span> : <span class="fmt">/is[</span>图标大小<span class="fmt">]</span></td></tr>
+<tr class="wide"><td class="optsw1">/p</td><td class="sep">:</td><td>指定菜单的显示坐标。<br>
+<span class="fmtlabel">格式</span> : <span class="fmt">/p[</span>X 坐标<span class="fmt">]:[</span>Y 坐标<span class="fmt">]</span></td></tr>
+</table>
+</div>
+<div class="gap1"><br></div>
+
+<div class="p3">
+<b>菜单选项示例：</b><br>
+<div class="example">
+<table class="menuoptexm">
+<tr><td class="exmsw">/r10 /c3</td><td>以 10 行 3 列显示菜单。</td></tr>
+<tr><td class="exmsw">/is32</td><td>以 32 x 32 像素显示图标。</td></tr>
+<tr><td class="exmsw">/p400:300</td><td>菜单将显示在 X=400、Y=300 的坐标处。</td></tr>
+</table>
+</div>
+</div>
+
+<div class="h2"><img src="images/Dot.png">文件夹内容菜单专用选项</div>
+<div class="p2">
+除上述通用选项外，<a href="extFolderMenu.htm">文件夹内容菜单</a>还提供以下专用选项和过滤字符串。
+<div class="gap1"><br></div>
+
+<table>
+<div class="list"><img src="images/Dot_s.png" class="listicon">
+指定过滤字符串后，可以仅显示名称符合特定模式的文件。</div>
+<div class="list"><img src="images/Dot_s.png" class="listicon">
+过滤字符串中可以使用通配符“*”和“?”。“*”匹配零个或多个任意字符，“?”匹配任意单个字符。</div>
+<div class="list"><img src="images/Dot_s.png" class="listicon">
+如果未指定排序选项，文件将按文件名升序排序。</div>
+</table>
+</div>
+<div class="gap3"><br></div>
+
+<div class="p2">
+<table class="opttbl">
+<tr class="wide"><td class="optsw2">/max</td><td class="sep">:</td><td>限制显示的文件数量。此选项优先于<b>项目数</b>设置（位于选项对话框的<a href="optMenu.htm"><b>菜单</b></a>标签）。<br>
+<span class="fmtlabel">格式</span> : <span class="fmt">/max[</span>文件数量<span class="fmt">]</span></td></tr>
+
+<tr class="wide"><td class="optsw2">/in</td><td class="sep">:</td><td>不显示图标。</td></tr>
+
+<tr class="wide"><td class="optsw2">/il</td><td class="sep">:</td><td>使用 256 x 256 的系统图标。此选项优先于<b>使用超大系统图标</b>设置（位于选项对话框的<a href="optMenu.htm"><b>菜单</b></a>标签）。</td></tr>
+
+<tr class="wide"><td class="optsw2">/h</td><td class="sep">:</td><td>显示隐藏文件。（在 Windows 7 或更高版本中，系统文件也会显示。）</td></tr>
+
+<tr class="wide"><td class="optsw2">/ze</td><td class="sep">:</td><td>将 ZIP 压缩包的内容显示为子菜单。</td></tr>
+
+<tr class="narrow"><td class="optsw2">/f</td><td class="sep">:</td><td>与以下字符组合使用，以指定过滤操作。</td></tr>
+<tr class="narrow"><td class="optsw2">i</td><td class="sep">:</td><td>隐藏符合过滤字符串的文件。</td></tr>
+<tr class="wide"><td class="optsw2">d</td><td class="sep">:</td><td>文件夹也将纳入过滤范围。</td></tr>
+
+<tr class="narrow"><td class="optsw2">/s</td><td class="sep">:</td><td>与以下字符组合使用，以指定排序操作。（e、s、u、c、a 中只能指定一个。）</td></tr>
+<tr class="narrow"><td class="optsw2">e</td><td class="sep">:</td><td>按文件扩展名排序。</td></tr>
+<tr class="narrow"><td class="optsw2">s</td><td class="sep">:</td><td>按文件大小排序。</td></tr>
+<tr class="narrow"><td class="optsw2">u</td><td class="sep">:</td><td>按修改时间排序。</td></tr>
+<tr class="narrow"><td class="optsw2">c</td><td class="sep">:</td><td>按创建时间排序。</td></tr>
+<tr class="narrow"><td class="optsw2">a</td><td class="sep">:</td><td>按访问时间排序。</td></tr>
+<tr class="narrow"><td class="optsw2">r</td><td class="sep">:</td><td>按降序排序。</td></tr>
+<tr class="narrow"><td class="optsw2">d</td><td class="sep">:</td><td>排序时不将文件夹和文件分开排列。</td></tr>
+<tr class="wide"><td class="optsw2">n</td><td class="sep">:</td><td>不排序。</td></tr>
+
+<tr class="wide"><td class="optsw2">/i</td><td class="sep">:</td><td>子菜单继承过滤字符串和排序选项。</td></tr>
+</table>
+</div>
+<div class="gap1"><br></div>
+
+<div class="p3">
+<b>菜单选项示例：</b><br>
+<div class="example">
+<table class="menuoptexm">
+<tr><td class="exmsw">/h /in /ssr</td><td>显示隐藏文件、不显示图标，并按文件大小降序显示菜单。</td></tr>
+<tr><td class="exmsw">*.txt *.html</td><td>仅显示扩展名为“.txt”或“.html”的文件。</td></tr>
+<tr><td class="exmsw">*.dat *.tmp /fi</td><td>隐藏扩展名为“.dat”和“.tmp”的文件。</td></tr>
+<tr><td class="exmsw">abc???.jpg /sur</td><td>仅显示文件名以“abc”开头、共 6 个字符的“.jpg”文件，并按修改时间从新到旧显示。</td></tr>
+</table>
+</div>
+</div>
+
+</body>
+</html>
