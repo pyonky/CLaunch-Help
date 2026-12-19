@@ -70,6 +70,8 @@ The following files should be saved using the appropriate ANSI code page for eac
 
 The HTML help pages (`*.htm`) may be stored in UTF-8.
 
+When compiling a CHM file, make sure the Windows system locale (language for non-Unicode programs) uses the same ANSI code page as the project files.
+
 ## Contributions
 
 Corrections, improvements, and translations are welcome.
